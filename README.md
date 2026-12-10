@@ -38,7 +38,7 @@ Layer 3: Mechanical Lifecycle Hook hooks/antigravity/god_mode_guard.py (stdlib P
 ## Repository Layout
 
 ```text
-god-mode-agent/
+god-mode/
 ├── rules/
 │   ├── AGENTS.snippet.md          # Dynamic-scale operating principles (drop into AGENTS.md / CLAUDE.md)
 │   └── COMMUNICATION.snippet.md   # Bottom-up clarity, 3-sentence review anchor, numbered reaction lists
@@ -66,8 +66,8 @@ god-mode-agent/
 1. Clone the repository and run the non-destructive installer (installs the `god-mode` skill and `god_mode_guard.py` hook script without overwriting your existing `AGENTS.md` or `hooks.json`):
 
 ```bash
-git clone https://github.com/yejasper6-netizen/god-mode-agent.git
-cd god-mode-agent
+git clone https://github.com/yejasper6-netizen/god-mode.git
+cd god-mode
 bash scripts/install-antigravity.sh
 ```
 
@@ -125,6 +125,7 @@ What the 12 tests verify:
 
 ## Credits & Attribution
 
+- **Author:** [Anson Ye (@ansonye42)](https://x.com/ansonye42)
 - **Original Inspiration & Philosophy:** [gabriel (@gabriel1)](https://x.com/gabriel1) — [the master prompt (fix any vibecoded project)](https://x.com/gabriel1/status/2130749150522114306) (2026-12-10). This repository does not redistribute the full original essay; it open-sources an independent 3-layer harness, skill, and hook implementation built to operationalize its principles without context bloat.
 - **Empirical Foundations:**
   - Gloaguen et al. (2026), *Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?* (`arXiv:2602.11988`)
