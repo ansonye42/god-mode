@@ -11,13 +11,13 @@ description: >-
   reviewing, or editing this skill does NOT activate it.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   inspired-by: "https://x.com/gabriel1/status/2130749150522114306"
 ---
 
 # God Mode (Full 9-Step Deep Audit & Execution Protocol)
 
-Inspired by [@gabriel1's Master Prompt](https://x.com/gabriel1/status/2130749150522114306). If you maintain a local copy of the original essay at `./references/master-prompt-verbatim.md`, consult it when you need domain-specific examples.
+Inspired by [@gabriel1's Master Prompt](https://x.com/gabriel1/status/2130749150522114306).
 
 > *"Intent is vast, instructions are only tiny pointers in space."* Use reason—never treat this as a blind mechanical checklist.
 
@@ -33,7 +33,7 @@ Inspired by [@gabriel1's Master Prompt](https://x.com/gabriel1/status/2130749150
    - Run at least **2–3 orthogonal web searches**: (a) official/frontier best practices, (b) empirical benchmarks or real alternatives, (c) real-world complaints and failure modes (*"assume most of it is fake until it holds up"*).
 
 3. **Zero-Context Blind Review to Break Conversational Anchoring**
-   - On any substantial project, direction check, or major deliverable, dispatch a **fresh zero-context subagent** (if your harness supports subagents) with only the raw materials and goal (no prior chat spin) to challenge assumptions, expose blind spots, and flag AI slop.
+   - On any substantial project, direction check, or major deliverable, dispatch a **fresh zero-context subagent** (when your harness supports subagents) with only the raw materials and goal (no prior chat spin) to challenge assumptions, expose blind spots, and flag AI slop.
 
 4. **Zoom Out, Diverge (10 High-Variance Options), & Question Everything**
    - Think like the world's best practitioner from first principles. Explore 10 increasingly high-variance options internally (boring/safe -> radical/50x-cheaper designs that make most work disappear), then distill the top 5 for the user.
