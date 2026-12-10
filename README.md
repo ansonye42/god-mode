@@ -9,12 +9,12 @@ A lean, empirically grounded **3-layer agent harness** that turns [@gabriel1's M
 Just paste this single sentence into **Antigravity, Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, or Windsurf**:
 
 ```text
-Install and configure https://github.com/yejasper6-netizen/god-mode for my current AI harness.
+Install and configure https://github.com/ansonye42/god-mode for my current AI harness.
 ```
 
 > **Skill-only shortcut (Layer 2 via `skills.sh`):**
 > ```bash
-> npx skills add yejasper6-netizen/god-mode
+> npx skills add ansonye42/god-mode
 > ```
 
 ---
@@ -70,7 +70,7 @@ If a user asked you to install this repository for them, follow these exact step
 
 1. **Never clone into the user's active project.** Clone into a temp directory:
    ```bash
-   git clone --depth 1 https://github.com/yejasper6-netizen/god-mode.git /tmp/god-mode
+   git clone --depth 1 https://github.com/ansonye42/god-mode.git /tmp/god-mode
    ```
 2. **Preview first (`--dry-run`)** using your detected harness (`antigravity`, `claude`, `codex`, `cursor`, `opencode`, `copilot`, or `windsurf`):
    ```bash
